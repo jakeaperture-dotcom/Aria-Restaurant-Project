@@ -1,0 +1,1206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Aria Cucina Italiana: Boracay's #1 Italian restaurant for over 21 years. Enjoy authentic Italian cuisine, brick-oven pizzas, homemade pasta, and Mediterranean-inspired dishes in a stylish, tropical beachfront setting at D'Mall, Station 2."
+    />
+    <meta
+      name="keywords"
+      content="Aria, Aria Gelato, Italian restaurant Boracay, authentic Italian cuisine, pizza, pasta, Boracay beachfront dining"
+    />
+    <meta name="author" content="Aria Cucina Italiana Boracay" />
+    <title>Aria Cucina Italiana | Authentic Italian Dining in Boracay</title>
+    <link rel="icon" type="image/webp" href="images/icons/favicon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courgette&family=Montserrat:wght@400;700&family=Noto+Sans&family=Poppins:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="scripts/tailwind.config.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="container-copy flex h-full items-center justify-between">
+        <a href="index.html" aria-label="Aria home">
+          <img
+            class="main-logo"
+            id="mainLogo"
+            src="images/icons/logo.webp"
+            data-light="images/icons/logo.webp"
+            data-dark="images/icons/logo2.webp"
+            alt="ARIA Logo"
+          />
+        </a>
+
+        <nav class="nav-wrap h-full" aria-label="Main navigation">
+          <ul class="flex h-full items-center justify-center gap-1 xl:gap-3">
+            <li>
+              <a
+                class="nav-link"
+                href="https://www.aria.com.ph/ariadelivery.html"
+                title="Order Aria delivery online."
+                >Order</a
+              >
+            </li>
+            <li>
+              <a
+                class="nav-link"
+                href="https://www.aria.com.ph/menu.html"
+                title="See our extensive menu offerings of authentic Italian cuisine."
+                >Menu</a
+              >
+            </li>
+            <li class="nav-dropdown">
+              <a
+                class="nav-link"
+                href="https://www.aria.com.ph/about.html"
+                title="Find out more about Aria."
+                >Find out more
+                <i class="fa fa-angle-down ml-2" aria-hidden="true"></i
+              ></a>
+              <ul class="nav-submenu" aria-label="Find out more links">
+                <li>
+                  <a href="https://www.aria.com.ph/about.html">About Aria</a>
+                </li>
+                <li>
+                  <a href="https://www.aria.com.ph/gallery.html">Gallery</a>
+                </li>
+                <li>
+                  <a href="https://www.aria.com.ph/contact.html">Locations</a>
+                </li>
+                <li>
+                  <a href="https://www.aria.com.ph/ariagelato/index.html"
+                    >Aria Gelato</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a
+                class="nav-link"
+                href="https://www.aria.com.ph/contact.html"
+                title="Location map, inquiries, and phone delivery info."
+                ><i class="fa fa-map-marker mr-2" aria-hidden="true"></i
+                >Location</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-5">
+          <a
+            class="social-link"
+            href="https://www.facebook.com/AriaCucinaItaliana"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><i class="fa fa-facebook" aria-hidden="true"></i
+          ></a>
+          <a
+            class="social-link"
+            href="https://www.instagram.com/ariacucinaitaliana"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><i class="fa fa-instagram" aria-hidden="true"></i
+          ></a>
+          <button
+            class="hamburger"
+            id="openSidebar"
+            type="button"
+            aria-label="Open sidebar menu"
+          ></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside
+      class="sidebar-panel"
+      id="sidebarPanel"
+      aria-label="Sidebar navigation"
+    >
+      <button
+        class="absolute right-5 top-5 p-3 text-xl text-[#111] hover:text-aria-wine"
+        id="closeSidebar"
+        type="button"
+        aria-label="Close sidebar"
+      >
+        <i class="fa fa-close" aria-hidden="true"></i>
+      </button>
+      <nav class="pt-[95px] pb-[70px]" aria-label="Sidebar links">
+        <ul class="space-y-[13px] text-center">
+          <li>
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/ariadelivery.html"
+              >Order</a
+            >
+          </li>
+          <li>
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/menu.html"
+              >Menu</a
+            >
+          </li>
+          <li>
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/about.html"
+              >Find out more</a
+            >
+          </li>
+          <li>
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/contact.html"
+              >Location</a
+            >
+          </li>
+          <li>
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/gallery.html"
+              >Gallery</a
+            >
+          </li>
+          <li class="pb-5">
+            <a
+              class="text-sm uppercase text-[#222] hover:text-aria-wine"
+              href="https://www.aria.com.ph/ariagelato/index.html"
+              >Aria Gelato</a
+            >
+          </li>
+          <li>
+            <a
+              class="mx-auto inline-flex h-10 w-[150px] items-center justify-center rounded-[10px] bg-[#111] text-xs uppercase tracking-[.08em] text-white hover:bg-aria-wine"
+              href="https://www.aria.com.ph/reservation.html"
+              >Reservation</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div class="px-[60px] pb-10 max-sm:px-5">
+        <h2 class="compact-title mb-[33px] text-center text-lg">Gallery</h2>
+        <div class="sidebar-gallery grid grid-cols-3 gap-[10px]">
+          <a href="images/photo-gallery-03.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-03.webp"
+              alt="Calabrese pizza"
+          /></a>
+          <a href="images/photo-gallery-04.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-04.webp"
+              alt="Fetuccine alla norma"
+          /></a>
+          <a href="images/photo-gallery-10.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-10.webp"
+              alt="Scaloppine ai funghi"
+          /></a>
+          <a href="images/photo-gallery-12.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-12.webp"
+              alt="Boscaiola pizza"
+          /></a>
+          <a href="images/photo-gallery-09.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-09.webp"
+              alt="Insalata di tonno"
+          /></a>
+          <a href="images/photo-gallery-01.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-01.webp"
+              alt="Spiedine di mare"
+          /></a>
+          <a href="images/photo-gallery-07.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-07.webp"
+              alt="Gnocchi pesto"
+          /></a>
+          <a href="images/photo-gallery-05.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-05.webp"
+              alt="Spaghetti marinara"
+          /></a>
+          <a href="images/photo-gallery-02.webp"
+            ><img
+              loading="lazy"
+              decoding="async"
+              src="images/photo-gallery-thumb-02.webp"
+              alt="Zuppa di pesce"
+          /></a>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section
+        class="hero slider-wrap"
+        id="heroSlider"
+        aria-label="Aria featured slides"
+      >
+        <article class="hero-slide hero-slide-order" data-slide>
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-caption>
+              Beachfront Italian in Boracay
+            </p>
+            <h1 class="hero-heading">Order Aria tonight</h1>
+            <a
+              class="hero-cta"
+              data-slide-button
+              href="https://www.aria.com.ph/ariadelivery.html"
+              >Order Now</a
+            >
+          </div>
+        </article>
+        <article class="hero-slide hero-slide-menu" data-slide>
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-caption>
+              Pizza, pasta, seafood, cocktails
+            </p>
+            <h2 class="hero-heading">Explore the menu</h2>
+            <a
+              class="hero-cta"
+              data-slide-button
+              href="https://www.aria.com.ph/menu.html"
+              >See Menu</a
+            >
+          </div>
+        </article>
+        <article class="hero-slide hero-slide-location" data-slide>
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-caption>D'Mall, Station 2</p>
+            <h2 class="hero-heading">Find us by the beach</h2>
+            <a
+              class="hero-cta"
+              data-slide-button
+              href="https://www.aria.com.ph/contact.html"
+              >Find Out More</a
+            >
+          </div>
+        </article>
+        <button
+          class="slider-arrow slider-prev"
+          type="button"
+          data-prev
+          aria-label="Previous slide"
+        >
+          <i class="fa fa-angle-left" aria-hidden="true"></i>
+        </button>
+        <button
+          class="slider-arrow slider-next"
+          type="button"
+          data-next
+          aria-label="Next slide"
+        >
+          <i class="fa fa-angle-right" aria-hidden="true"></i>
+        </button>
+        <div
+          class="slider-dots"
+          data-dots
+          aria-label="Hero slide controls"
+        ></div>
+      </section>
+
+      <section class="pattern-1 py-[105px] pt-[120px]">
+        <div
+          class="container-copy grid items-center gap-[60px] md:grid-cols-2 md:gap-[30px]"
+        >
+          <div class="reveal text-center">
+            <span class="script-title">Aria Cucina Italiana</span>
+            <h2 class="section-title mb-[35px] mt-[5px]">Welcome</h2>
+            <p class="mx-auto mb-[22px] max-w-[513px]">
+              ARIA is one of Boracay's premier dining destinations and the
+              island's top Italian restaurant for over 21 years. With its
+              stylish modern yet tropical interiors and cozy ambiance, ARIA sets
+              the standard for exceptional dining experiences. Enjoy authentic
+              Italian cuisine and handcrafted cocktails beneath the stars at our
+              beachfront location in D'Mall, Station 2 - the heart of Boracay's
+              activity. From families to friends, ARIA offers a welcoming
+              atmosphere and delicious Mediterranean-inspired dishes, making
+              every visit truly memorable.
+            </p>
+            <a
+              href="https://www.aria.com.ph/about.html"
+              class="small-link justify-center"
+              >Our Story
+              <i class="fa fa-long-arrow-right" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div
+            class="welcome-feature mx-auto overflow-hidden rounded-[10px]"
+            data-fixed-window
+          >
+            <div
+              class="parallax-band fixed-window-bg flex flex-col items-center justify-center text-center"
+            >
+              <span
+                class="fixed-window-layer"
+                data-fixed-window-layer
+                aria-hidden="true"
+              ></span>
+              <div class="fixed-window-content">
+                <span class="script-title px-4">The finest</span>
+                <h3
+                  class="section-title section-title-light px-4 pt-1 text-[32px] sm:text-[42px]"
+                >
+                  Italian cuisine
+                </h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div
+          class="parallax-band aria-boracay-band flex min-h-[420px] flex-col items-center justify-center text-center"
+        >
+          <span class="script-title px-4">Discover</span>
+          <h2 class="section-title section-title-light px-4 pt-1">
+            Aria Boracay
+          </h2>
+        </div>
+        <div class="bg-white pb-[133px] pt-[77px]">
+          <div class="container-copy grid gap-[30px] md:grid-cols-3">
+            <article class="reveal pt-[30px]">
+              <a class="zoom-card aspect-[370/219]" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/intro-01.webp"
+                  alt="Romantic Sunset Dining"
+              /></a>
+              <div class="pt-[35px]">
+                <a
+                  href="#"
+                  title="Beach front dining in Aria with one of the beach sunset views you will ever experience."
+                  ><h3 class="compact-title mb-[13px] hover:text-aria-wine">
+                    Romantic Restaurant
+                  </h3></a
+                >
+                <p class="mb-5">Enjoy a beach front sunset dining.</p>
+              </div>
+            </article>
+            <article class="reveal pt-[30px]">
+              <a class="zoom-card aspect-[370/219]" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/intro-02.webp"
+                  alt="Delicious Italian food"
+              /></a>
+              <div class="pt-[35px]">
+                <a
+                  href="#"
+                  title="Aria brings you one of the most extensive authentic Italian menu offerings not just in Boracay but the Philippines."
+                  ><h3 class="compact-title mb-[13px] hover:text-aria-wine">
+                    Delicious Food
+                  </h3></a
+                >
+                <p class="mb-5">
+                  Authentic Italian Cuisine using the finest ingredients
+                  available.
+                </p>
+              </div>
+            </article>
+            <article class="reveal pt-[30px]">
+              <a class="zoom-card aspect-[370/219]" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/intro-03.webp"
+                  alt="Wine selection"
+              /></a>
+              <div class="pt-[35px]">
+                <a
+                  href="#"
+                  title="Aria wine selection will suit every meal in the menu."
+                  ><h3 class="compact-title mb-[13px] hover:text-aria-wine">
+                    Wines You Love
+                  </h3></a
+                >
+                <p class="mb-5">
+                  Pick your wine from our extensive selection of fine wines.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pattern-2 menu-section py-[115px] pb-[120px]">
+        <div class="container-copy">
+          <div class="reveal mb-[22px] text-center">
+            <span class="script-title">Discover</span>
+            <h2 class="section-title mt-[2px]">Our Menu</h2>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-grid-left">
+              <a class="menu-tile" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-01a.webp"
+                  alt="Aria lunch menu"
+                /><span class="menu-label">Lunch</span></a
+              >
+              <a class="menu-tile" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-05b.webp"
+                  alt="Aria dinner menu"
+                /><span class="menu-label">Dinner</span></a
+              >
+              <a class="menu-tile menu-tile-wide" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-13b.webp"
+                  alt="Aria cocktail drinks"
+                /><span class="menu-label min-w-[255px]">Barmansmix</span></a
+              >
+            </div>
+            <div class="menu-grid-right">
+              <a class="menu-tile" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-08a.webp"
+                  alt="Aria drink menu"
+                /><span class="menu-label">Drink</span></a
+              >
+              <a class="menu-tile" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-10a.webp"
+                  alt="Aria appetizer menu"
+                /><span class="menu-label min-w-[190px]">Appetizer</span></a
+              >
+              <a class="menu-tile" href="#"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/our-menu-16.webp"
+                  alt="Aria dessert menu"
+                /><span class="menu-label min-w-[173px]">Dessert</span></a
+              >
+            </div>
+          </div>
+          <div class="reveal mt-8 text-center">
+            <a
+              href="https://www.aria.com.ph/menu.html"
+              class="small-link justify-center"
+              >See our full menu
+              <i class="fa fa-long-arrow-right" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="event-area slider-wrap"
+        id="eventSlider"
+        aria-label="Events and highlights"
+      >
+        <div class="event-heading text-center">
+          <span class="script-title px-4">Upcoming</span>
+          <h2 class="section-title section-title-light px-4 pt-1">
+            Events &amp; Highlights
+          </h2>
+        </div>
+        <div class="event-track relative">
+          <article class="event-slide" data-slide>
+            <div class="container-copy relative z-[1]">
+              <div class="event-card mx-auto max-w-[970px]" data-event-card>
+                <a
+                  class="event-image event-image-campania"
+                  href="https://www.aria.com.ph/ariadelivery.html"
+                >
+                  <span class="event-ribbon"
+                    ><span>Italy's Regional Special</span></span
+                  >
+                </a>
+                <div class="event-copy">
+                  <h3 class="compact-title mb-[10px]">
+                    Aria Cucina Italiana - Monthly Regional Specials!
+                  </h3>
+                  <p>
+                    For 21 years Aria have come up with many great food and our
+                    regular guests always look forward to our Specials. Our
+                    Italian Executive Chef is always cooking up new ideas for
+                    Aria. Starting August, 2024 we will present you with
+                    authentic Italian cuisine every month from different regions
+                    of Italy!
+                  </p>
+                  <a
+                    href="https://www.aria.com.ph/ariadelivery.html"
+                    class="small-link mt-10 justify-center"
+                    >Aria delivers within Boracay areas daily from 11:00 A.M. to
+                    11:00 P.M., Order Online Now!
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="event-slide" data-slide>
+            <div class="container-copy relative z-[1]">
+              <div class="event-card mx-auto max-w-[970px]" data-event-card>
+                <a
+                  class="event-image event-image-floor"
+                  href="https://www.aria.com.ph/contact.html"
+                >
+                  <span class="event-ribbon"><span>Aria 2nd Floor</span></span>
+                </a>
+                <div class="event-copy">
+                  <h3 class="compact-title mb-[10px]">We have expanded!</h3>
+                  <p>Aria Cucina Italiana 2nd floor</p>
+                  <a
+                    href="https://www.aria.com.ph/contact.html"
+                    class="small-link mt-10 justify-center"
+                    >We have TWO, yes two 2nd floor dining area with breath
+                    taking view of the Boracay famous white beach. We can take
+                    reservation up to 50 - 60 pax. Booking in advance is needed,
+                    subject to date and time availability.
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <button
+          class="slider-arrow slider-prev"
+          type="button"
+          data-prev
+          aria-label="Previous event"
+        >
+          <i class="fa fa-angle-left" aria-hidden="true"></i>
+        </button>
+        <button
+          class="slider-arrow slider-next"
+          type="button"
+          data-next
+          aria-label="Next event"
+        >
+          <i class="fa fa-angle-right" aria-hidden="true"></i>
+        </button>
+        <div
+          class="slider-dots bottom-[70px]"
+          data-dots
+          aria-label="Event slide controls"
+        ></div>
+      </section>
+
+      <section class="pattern-1 py-[100px] pb-[110px]">
+        <div class="container-copy grid items-start gap-[30px] lg:grid-cols-2">
+          <div class="reveal pb-[30px]">
+            <div class="mb-[35px] text-center">
+              <span class="script-title">Reservation</span>
+              <h2 class="section-title mt-[2px]">Book table</h2>
+            </div>
+            <iframe
+              title="Aria reservation form"
+              src="https://docs.google.com/forms/d/e/1FAIpQLSfgAmw4f6DJOSdH1pp9ADzO65s87blsQ1fSu5tnq5EmVZHusA/viewform?embedded=true"
+              width="100%"
+              height="500"
+              >Loading...</iframe
+            >
+          </div>
+          <div class="reveal mx-auto w-full max-w-[390px] pb-[30px] pt-[18px]">
+            <a class="zoom-card aspect-[390/390]" href="#"
+              ><img
+                loading="lazy"
+                decoding="async"
+                src="images/booking-01.webp"
+                alt="Aria Boracay beach front facade"
+            /></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-cover parallax-band">
+        <div class="relative z-[1] px-4 py-[225px] text-center">
+          <span class="script-title">Discover ARIA</span>
+          <h2
+            class="section-title section-title-light mx-auto max-w-[1050px] pt-1"
+          >
+            Discover Authentic Italian Dishes in Boracay.
+          </h2>
+          <button
+            class="play-button"
+            type="button"
+            id="openVideo"
+            aria-label="Play Aria video"
+          >
+            <i class="fa fa-play ml-1" aria-hidden="true"></i>
+          </button>
+        </div>
+      </section>
+
+      <section class="pt-[115px]">
+        <div class="mb-[2px] text-center">
+          <span class="script-title px-4">Customers Say</span>
+          <h2 class="section-title px-4 pt-1">Facebook Reviews</h2>
+        </div>
+        <div class="slider-wrap relative" id="reviewSlider">
+          <div class="review-stage">
+            <article class="review-slide" data-slide>
+              <div class="container-copy text-center">
+                <div class="review-avatar" data-review-avatar>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="images/avatar-fb01.webp"
+                    alt="Aria Facebook comment"
+                  />
+                </div>
+                <div class="review-copy mx-auto mt-[33px]" data-review-copy>
+                  <div class="review-text-wrap" data-review-text>
+                    <p class="text-[18px] leading-[1.7]">
+                      This is authentic italian Kitchen!!! If you eat here the
+                      fresh food, you feel like in italy! Pasta al Dente, Very
+                      real fresh seafood, and a delicious italian pizza! Best
+                      Service-no long to wait! Come here and enjoy it!
+                    </p>
+                  </div>
+                  <button
+                    class="review-toggle"
+                    type="button"
+                    data-review-toggle
+                    aria-expanded="false"
+                  >
+                    Read more
+                    <i class="fa fa-angle-down" aria-hidden="true"></i>
+                  </button>
+                  <div
+                    class="mt-3 flex justify-center gap-1 text-lg text-aria-wine"
+                    aria-label="Five star rating"
+                  >
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i>
+                  </div>
+                  <a
+                    class="small-link mt-8 justify-center"
+                    href="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmario.weltklasse%2Fposts%2F1703777182976673%3A0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >View comment in Facebook</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="review-slide" data-slide>
+              <div class="container-copy text-center">
+                <div class="review-avatar" data-review-avatar>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="images/avatar-fb02.webp"
+                    alt="Aria Facebook review"
+                  />
+                </div>
+                <div class="review-copy mx-auto mt-[33px]" data-review-copy>
+                  <div class="review-text-wrap" data-review-text>
+                    <p class="text-[18px] leading-[1.7]">
+                      If you're a pizza and pasta lover, this place is for you.
+                      Had my favorite bolognese here and it was delicious. One
+                      order of pasta is good for 2-3. But I ate it all by
+                      myself. Located at the end of dmall facing the beach you
+                      will not have a hard time looking for this restaurant.
+                      It's few steps away from Epic. You can have coffee and
+                      desserts afterwards, their sister restaurant Cafe del Sol
+                      is just beside them.
+                    </p>
+                  </div>
+                  <button
+                    class="review-toggle"
+                    type="button"
+                    data-review-toggle
+                    aria-expanded="false"
+                  >
+                    Read more
+                    <i class="fa fa-angle-down" aria-hidden="true"></i>
+                  </button>
+                  <div
+                    class="mt-3 flex justify-center gap-1 text-lg text-aria-wine"
+                    aria-label="Five star rating"
+                  >
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i>
+                  </div>
+                  <a
+                    class="small-link mt-8 justify-center"
+                    href="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fjorez.vidal%2Fposts%2F10208532109574087%3A0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >View comment in Facebook</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="review-slide" data-slide>
+              <div class="container-copy text-center">
+                <div class="review-avatar" data-review-avatar>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="images/avatar-fb03.webp"
+                    alt="Aria Facebook comment"
+                  />
+                </div>
+                <div class="review-copy mx-auto mt-[33px]" data-review-copy>
+                  <div class="review-text-wrap" data-review-text>
+                    <p class="text-[18px] leading-[1.7]">
+                      Pizza crust is to die for. Pasta is yummylicious and good
+                      portion size.
+                    </p>
+                  </div>
+                  <button
+                    class="review-toggle"
+                    type="button"
+                    data-review-toggle
+                    aria-expanded="false"
+                  >
+                    Read more
+                    <i class="fa fa-angle-down" aria-hidden="true"></i>
+                  </button>
+                  <div
+                    class="mt-3 flex justify-center gap-1 text-lg text-aria-wine"
+                    aria-label="Five star rating"
+                  >
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i><i class="fa fa-star"></i
+                    ><i class="fa fa-star"></i>
+                  </div>
+                  <a
+                    class="small-link mt-8 justify-center"
+                    href="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fcooltrekker%2Fposts%2F10155429349169865%3A0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >View comment in Facebook</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+          <button
+            class="slider-arrow slider-prev"
+            type="button"
+            data-prev
+            aria-label="Previous review"
+          >
+            <i class="fa fa-angle-left" aria-hidden="true"></i>
+          </button>
+          <button
+            class="slider-arrow slider-next"
+            type="button"
+            data-next
+            aria-label="Next review"
+          >
+            <i class="fa fa-angle-right" aria-hidden="true"></i>
+          </button>
+          <div
+            class="slider-dots relative bottom-auto mt-[30px] h-[98px]"
+            data-dots
+            aria-label="Review slide controls"
+          ></div>
+        </div>
+      </section>
+
+      <section class="pattern-1 py-[85px]">
+        <form
+          class="container-copy flex flex-wrap items-center justify-center gap-5"
+          action="#"
+          method="post"
+        >
+          <label class="compact-title text-[22px]" for="newsletterEmail"
+            >ARIA Newsletter</label
+          >
+          <div
+            class="relative h-[50px] w-[270px] rounded-[10px] border-2 border-[#d9d9d9] bg-white"
+          >
+            <input
+              class="h-full w-full rounded-[10px] px-5 pr-12 text-sm text-[#666]"
+              id="newsletterEmail"
+              name="email-address"
+              type="email"
+              placeholder="Email Address"
+            />
+            <i
+              class="fa fa-envelope absolute right-[18px] top-1/2 -translate-y-1/2 text-[#666]"
+              aria-hidden="true"
+            ></i>
+          </div>
+          <button
+            class="inline-flex h-10 w-[160px] items-center justify-center rounded-[10px] bg-[#111] text-xs uppercase tracking-[.08em] text-white hover:bg-aria-wine"
+            type="submit"
+          >
+            Sign-up
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="bg-[#222]">
+      <div class="container-copy pb-[70px] pt-10">
+        <div class="grid gap-[30px] sm:grid-cols-2 md:grid-cols-3">
+          <section class="pt-[50px]">
+            <h2
+              class="mb-[33px] font-poppins text-[18px] font-medium uppercase tracking-[.11em] text-white"
+            >
+              Contact Us
+            </h2>
+            <ul
+              class="mb-[70px] space-y-[14px] text-[13px] leading-[1.7] text-[#999]"
+            >
+              <li>
+                <i
+                  class="fa fa-map-marker mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                Beach front, D'mall of Boracay,<br /><span class="ml-7"
+                  >Boracay Island, Philippines</span
+                >
+              </li>
+              <li>
+                <i
+                  class="fa fa-phone mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                (+36) 288 - 5573 or 777
+              </li>
+              <li>
+                <i
+                  class="fa fa-phone mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                0998-4828490 Smart/Viber or<br /><span class="ml-7"
+                  >0926-0846959 Globe/Viber</span
+                >
+              </li>
+              <li>
+                <i
+                  class="fa fa-envelope mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                reservations@aria.com.ph
+              </li>
+              <li>
+                <i
+                  class="fa fa-globe mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                Visit our
+                <a
+                  class="text-aria-wine hover:text-white"
+                  href="https://careers.aria.com.ph"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Career Page</a
+                >
+              </li>
+              <li>
+                <i
+                  class="fa fa-globe mr-2 inline-block w-5"
+                  aria-hidden="true"
+                ></i>
+                Visit
+                <a
+                  class="font-bold text-aria-wine hover:text-white"
+                  href="https://www.aria.com.ph/gelato"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Aria Gelato</a
+                >
+              </li>
+            </ul>
+            <h2
+              class="mb-8 font-poppins text-[18px] font-medium uppercase tracking-[.11em] text-white"
+            >
+              Opening Hours
+            </h2>
+            <ul class="space-y-1 text-[13px] leading-[1.7] text-[#999]">
+              <li>10:00 AM - 12:00 AM Everyday</li>
+              <li>10:00 AM - 1:00 AM Superpeak</li>
+            </ul>
+          </section>
+
+          <section class="pt-[50px]">
+            <h2
+              class="mb-[33px] font-poppins text-[18px] font-medium uppercase tracking-[.11em] text-white"
+            >
+              Tripadvisor Comments
+            </h2>
+            <div class="mb-[25px] text-[13px] leading-[1.7] text-[#999]">
+              <i
+                class="fa fa-tripadvisor mr-2 text-[#ccc]"
+                aria-hidden="true"
+              ></i>
+              <a
+                class="text-[#09a64f] hover:text-white"
+                href="https://www.tripadvisor.com/members/633russells"
+                target="_blank"
+                rel="noopener noreferrer"
+                >@RussellS Orlando, Florida</a
+              >
+              <p class="mb-[18px] mt-1">
+                My husband and I and another couple went to Aria for lunch on
+                Memorial Day. The lunch was wonderful!! ...
+                <a
+                  class="text-[#09a64f] hover:text-white"
+                  href="https://www.tripadvisor.com/Restaurant_Review-g294260-d1147256-Reviews-Aria_Restaurant-Boracay_Malay_Aklan_Province_Panay_Island_Visayas.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >https://tripadvisor.com/ariaboracay</a
+                >
+              </p>
+              <span class="text-[#09a64f]"
+                ><i class="fa fa-star"></i> <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i> <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i
+              ></span>
+            </div>
+            <div class="text-[13px] leading-[1.7] text-[#999]">
+              <i
+                class="fa fa-tripadvisor mr-2 text-[#ccc]"
+                aria-hidden="true"
+              ></i>
+              <a
+                class="text-[#09a64f] hover:text-white"
+                href="https://www.tripadvisor.com.ph/members/djoette"
+                target="_blank"
+                rel="noopener noreferrer"
+                >@Djoette Paris, France</a
+              >
+              <p class="mb-[18px] mt-1">
+                Une salade delicieuse roquette pasteque feta pignon, un regal
+                !!! La pizza etait moyenne. Situe a l'entree ...
+                <a
+                  class="text-[#09a64f] hover:text-white"
+                  href="https://www.tripadvisor.com/Restaurant_Review-g294260-d1147256-Reviews-Aria_Restaurant-Boracay_Malay_Aklan_Province_Panay_Island_Visayas.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >https://tripadvisor.com/ariaboracay</a
+                >
+              </p>
+              <span class="text-[#09a64f]"
+                ><i class="fa fa-star"></i> <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i> <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i
+              ></span>
+            </div>
+          </section>
+
+          <section class="pt-[50px]">
+            <h2
+              class="mb-[38px] font-poppins text-[18px] font-medium uppercase tracking-[.11em] text-white"
+            >
+              Gallery
+            </h2>
+            <div class="footer-gallery grid grid-cols-4 gap-[10px]">
+              <a href="images/photo-gallery-01.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-01.webp"
+                  alt="Spiedine di mare"
+              /></a>
+              <a href="images/photo-gallery-02.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-02.webp"
+                  alt="Zuppa di pesce"
+              /></a>
+              <a href="images/photo-gallery-03.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-03.webp"
+                  alt="Calabrese pizza"
+              /></a>
+              <a href="images/photo-gallery-04.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-04.webp"
+                  alt="Fetuccine alla norma"
+              /></a>
+              <a href="images/photo-gallery-05.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-05.webp"
+                  alt="Spaghetti marinara"
+              /></a>
+              <a href="images/photo-gallery-07.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-07.webp"
+                  alt="Gnocchi pesto"
+              /></a>
+              <a href="images/photo-gallery-06.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-06.webp"
+                  alt="Calamari grilled"
+              /></a>
+              <a href="images/photo-gallery-08.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-08.webp"
+                  alt="Cocktail di gamberetti"
+              /></a>
+              <a href="images/photo-gallery-09.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-09.webp"
+                  alt="Insalata di tonno"
+              /></a>
+              <a href="images/photo-gallery-10.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-10.webp"
+                  alt="Scallopine ai funghi"
+              /></a>
+              <a href="images/photo-gallery-11.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-11.webp"
+                  alt="Penne al ragut"
+              /></a>
+              <a href="images/photo-gallery-12.webp"
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/photo-gallery-thumb-12.webp"
+                  alt="Boscaiola pizza"
+              /></a>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="bg-[#111]">
+        <div
+          class="container-copy flex flex-wrap items-center justify-between gap-5 py-[22px]"
+        >
+          <div class="flex items-center gap-5 text-[#999]">
+            <a
+              class="hover:text-white"
+              href="https://www.facebook.com/AriaCucinaItaliana"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              ><i class="fa fa-facebook" aria-hidden="true"></i
+            ></a>
+            <a
+              class="hover:text-white"
+              href="https://www.instagram.com/ariacucinaitaliana"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="fa fa-instagram" aria-hidden="true"></i
+            ></a>
+          </div>
+          <p class="font-noto text-[14px] leading-[1.7] text-[#999]">
+            &copy; 2024 ARIA All rights reserved |
+            <a
+              class="hover:text-white"
+              href="https://www.careers.aria.com.ph"
+              target="_blank"
+              rel="noopener noreferrer"
+              >B.E.R.I.</a
+            >
+            |
+            <a
+              class="hover:text-white"
+              href="https://www.aria.com.ph/copyright_aria2018.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Terms &amp; Conditions</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      class="back-top"
+      id="backTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa fa-angle-double-up" aria-hidden="true"></i>
+    </button>
+
+    <div
+      class="modal-video"
+      id="videoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Aria video"
+    >
+      <button
+        class="close-video"
+        id="closeVideo"
+        type="button"
+        aria-label="Close video"
+      >
+        &times;
+      </button>
+      <div class="video-frame">
+        <iframe
+          id="videoIframe"
+          src="https://www.youtube.com/embed/LsUIKdoA_F4?rel=0&amp;controls=0"
+          title="Aria Cucina Italiana video"
+          allow="autoplay; encrypted-media"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
